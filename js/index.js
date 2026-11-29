@@ -1,6 +1,6 @@
 window.addEventListener('load', function () {
   var isLongScroll = false;
-  document.querySelectorAll('a[class="long-scroll"]').forEach((item) =>
+  document.querySelectorAll('a.long-scroll').forEach((item) =>
     item.addEventListener('click', function (e) {
       e.preventDefault(); // Prevent the default smooth scroll behavior
 
