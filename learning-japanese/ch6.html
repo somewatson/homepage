@@ -43,6 +43,8 @@
       }
     </script>
     <script type="module" src="../js/learning-japanese-ch6.js"></script>
+    <script src="../js/chrome.js"></script>
+    <script src="../js/analytics.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/learning-japanese.css" />
 
     <script
@@ -58,7 +60,7 @@
           <h1 class="text-xl">Chapter 6 Vocab</h1>
           <a
             href="./index.html"
-            class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+            class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
           >
             <h3 class="text-md">&larr; Watson's Japanese Study Guide</h3>
           </a>
@@ -108,10 +110,37 @@
         </div>
       </div>
     </div>
-    <div class="fixed bottom-4 right-4 opacity-0 pointer-events-none" id="up-floating-link">
+    <div
+      class="fixed top-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:top-4 sm:right-4 opacity-100 pointer-events-auto"
+      id="live-status-link"
+    >
       <a
+        href="https://friends.washodo.tv"
+        target="_blank"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        Live Status &rarr;
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 left-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:left-4"
+      id="home-floating-link"
+    >
+      <a
+        href="../index.html"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        &larr; Home
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:right-4 opacity-0 pointer-events-none"
+      id="up-floating-link"
+    >
+      <a
+        data-umami-event="page-up"
         href="#body"
-        class="text-gray-950 underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
         >Up &uarr;</a
       >
     </div>

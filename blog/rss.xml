@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Some Watson&apos;s Blog</title>
+    <link>https://somewatson.com/blog/</link>
+    <description>Some Watson's blog: coding, self-hosting, and life.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 29 Nov 2026 13:58:15 GMT</lastBuildDate>
+    <atom:link href="https://somewatson.com/blog/rss.xml" rel="self" type="application/rss+xml" />
+        <item>
+      <title>Running DeepSeek-V4-Flash on 4× AMD MI300A with vLLM: the flags that actually mattered</title>
+      <link>https://somewatson.com/blog/post.html?p=2026-11-28%2Fdeepseek-v4-flash-on-4x-amd-mi300a-with-vllm</link>
+      <guid isPermaLink="true">https://somewatson.com/blog/post.html?p=2026-11-28%2Fdeepseek-v4-flash-on-4x-amd-mi300a-with-vllm</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>I have a server with four AMD Instinct MI300A APUs in it. Each one is a CPU and a GPU on the same package, sharing 128 GiB of HBM, so the box has 512 GiB of unified memory in total. I wanted to serve DeepSeek-V4-Flash (the 0731 checkpoint) on it with stock vLLM, with the full 1M-token context, tool…</description>
+      <category>vllm</category>
+      <category>rocm</category>
+      <category>mi300a</category>
+      <category>deepseek</category>
+      <category>self-hosting</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Some Watson's Blog</title>
+    <meta
+      name="description"
+      content="Some Watson's blog: thoughts on coding, self-hosting, and life. Posts are written in Markdown and rendered right here in your browser, the 1997 way."
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://somewatson.com/blog/post.html" />
+    <meta property="og:title" content="Some Watson's Blog" />
+    <meta
+      property="og:description"
+      content="Some Watson's blog: thoughts on coding, self-hosting, and life."
+    />
+    <meta property="og:image" content="https://somewatson.com/images/watson_pfp.png" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://somewatson.com/blog/post.html" />
+    <meta property="twitter:title" content="Some Watson's Blog" />
+    <meta
+      property="twitter:description"
+      content="Some Watson's blog: thoughts on coding, self-hosting, and life."
+    />
+    <meta property="twitter:image" content="https://somewatson.com/images/watson_pfp.png" />
+    <!-- Meta Tags Generated with https://metatags.io -->
+
+    <link rel="alternate" type="application/rss+xml" title="Some Watson's Blog" href="rss.xml" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it@14/dist/markdown-it.min.js"></script>
+    <script src="../js/blog-post.js"></script>
+    <script src="../js/chrome.js"></script>
+    <script src="../js/analytics.js"></script>
+    <script
+      defer
+      src="https://beancounter.somewatson.com/script.js"
+      data-website-id="ccde1498-574d-4ae4-ba1d-d91637a3167d"
+    ></script>
+    <link rel="stylesheet" type="text/css" href="../css/index.css" />
+    <link rel="stylesheet" type="text/css" href="../css/blog.css" />
+  </head>
+  <body id="body">
+    <div
+      class="relative grid min-h-screen grid-cols-[1fr_2.5rem_auto_2.5rem_1fr] grid-rows-[1fr_1px_auto_1px_1fr] py-8 sm:py-12"
+    >
+      <div class="col-start-3 row-start-3 flex max-w-2xl flex-col bg-gray-100 p-2">
+        <div class="rounded-xl bg-white p-6 sm:p-10 text-sm/7 text-gray-700">
+          <div class="space-y-4 text-sm text-gray-950 font-medium">
+            <h1 id="post-title" class="text-xl font-bold text-center mb-5">Watson's Blog</h1>
+            <p id="post-meta" class="text-center text-xs text-gray-500">
+              <span id="post-date"></span><span id="post-author"></span>
+            </p>
+            <ul id="post-tags" class="hidden flex-wrap justify-center gap-2 text-center"></ul>
+            <hr class="border-gray-200 mt-6" />
+            <article id="post-body" class="post-body text-gray-700 font-normal"></article>
+            <div class="text-center pt-5">
+              <a
+                href="./index.html"
+                class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2"
+              >
+                &larr; Back to Blog
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="fixed top-2 left-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:top-4 sm:left-4 hidden pointer-events-auto"
+      id="floating-post-toc"
+    >
+      <div id="post-toc-list"></div>
+    </div>
+    <div
+      class="fixed top-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:top-4 sm:right-4 opacity-100 pointer-events-auto"
+      id="live-status-link"
+    >
+      <a
+        href="https://friends.washodo.tv"
+        target="_blank"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        Live Status &rarr;
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 left-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:left-4"
+      id="home-floating-link"
+    >
+      <a
+        href="../index.html"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        &larr; Home
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:right-4 opacity-0 pointer-events-none"
+      id="up-floating-link"
+    >
+      <a
+        data-umami-event="page-up"
+        href="#body"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+        >Up &uarr;</a
+      >
+    </div>
+  </body>
+</html>

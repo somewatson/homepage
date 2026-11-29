@@ -35,7 +35,8 @@
 
     <title>Some Watson</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="js/index.js"></script>
+    <script src="../js/chrome.js"></script>
+    <script src="../js/analytics.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/index.css" />
 
     <script
@@ -51,7 +52,7 @@
           <h1 class="text-xl">Washodo Links</h1>
           <a
             href="../index.html"
-            class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+            class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
           >
             <h3 class="text-md">&larr; Homepage</h3>
           </a>
@@ -74,7 +75,7 @@
             Social Links &rarr;<a
               href="https://twitch.tv/omegamixed"
               target="_blank"
-              class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+              class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
               >Twitch<img class="inline-block" src="../images/brand-twitch.svg"
             /></a>
           </p>
@@ -93,7 +94,7 @@
             Social Links &rarr;<a
               href="https://twitch.tv/vembernono"
               target="_blank"
-              class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+              class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
               >Twitch<img class="inline-block" src="../images/brand-twitch.svg" />
             </a>
           </p>
@@ -112,18 +113,52 @@
             Social Links &rarr;<a
               href="https://twitch.tv/loveforawhile"
               target="_blank"
-              class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+              class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
               >Twitch<img class="inline-block" src="../images/brand-twitch.svg"
             /></a>
             <a
               href="https://www.youtube.com/@Loveforawhile"
               target="_blank"
-              class="underline decoration-sky-400 underline-offset-3 hover:decoration-2"
+              class="underline decoration-lime-600 underline-offset-3 hover:decoration-2"
               >YouTube<img class="inline-block" src="../images/brand-youtube.svg" />
             </a>
           </p>
         </div>
       </div>
+    </div>
+    <div
+      class="fixed top-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:top-4 sm:right-4 opacity-100 pointer-events-auto"
+      id="live-status-link"
+    >
+      <a
+        href="https://friends.washodo.tv"
+        target="_blank"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        Live Status &rarr;
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 left-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:left-4"
+      id="home-floating-link"
+    >
+      <a
+        href="../index.html"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+      >
+        &larr; Home
+      </a>
+    </div>
+    <div
+      class="fixed bottom-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:bottom-4 sm:right-4 opacity-0 pointer-events-none"
+      id="up-floating-link"
+    >
+      <a
+        data-umami-event="page-up"
+        href="#body"
+        class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 text-xs sm:text-sm"
+        >Up &uarr;</a
+      >
     </div>
   </body>
 </html>
