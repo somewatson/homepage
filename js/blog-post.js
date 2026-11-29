@@ -101,6 +101,14 @@ function loadPost() {
       const titleEl = document.getElementById('post-title');
       if (title) titleEl.textContent = title;
 
+      // Breadcrumb (bottom-left corner): Home › Blog › this post. The crumb is
+      // width-capped with an ellipsis; the full title rides in the tooltip.
+      const crumb = document.getElementById('breadcrumb-current');
+      if (crumb && title) {
+        crumb.textContent = ' \u203a ' + title;
+        crumb.title = title;
+      }
+
       const dateEl = document.getElementById('post-date');
       const authorEl = document.getElementById('post-author');
       if (date) dateEl.textContent = date;

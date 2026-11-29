@@ -43,13 +43,42 @@ window.addEventListener('load', function () {
   observer.observe(document.getElementById('communitybox'));
   observer.observe(document.getElementById('lorebox'));
 
-  // On mobile, let's make sure it doesn't snap while loading, so we scroll to top immediately
-  setTimeout(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth',
-    });
-  }, 100);
+  // Don't fight the browser's Back/Forward scroll restoration (bfcache): while
+  // the page is coming back, stop the auto-snap and let it land where it was,
+  // instead of smooth-scrolling away from the spot the reader was looking at.
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted) {
+      isLongScroll = true; // suppress snap during restoration
+      document.documentElement.style.scrollBehavior = 'auto'; // restore instantly
+      setTimeout(() => {
+        isLongScroll = false;
+        document.documentElement.style.scrollBehavior = '';
+      }, 300);
+    }
+  });
+
+  // Only nudge to the top on the very first load of this session (the mobile
+  // "don't snap while loading" guard). Reloads and back-nav restore your place.
+  try {
+    if (!sessionStorage.getItem('somewatson-top-scrolled')) {
+      sessionStorage.setItem('somewatson-top-scrolled', '1');
+      setTimeout(() => {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth',
+        });
+      }, 100);
+    }
+  } catch (err) {
+    // sessionStorage can be unavailable (private modes); fall back to always
+    // nudging to the top rather than breaking the layout.
+    setTimeout(() => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth',
+      });
+    }, 100);
+  }
 });
 
 function resetToc() {

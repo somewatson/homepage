@@ -212,8 +212,12 @@ site feels like one place:
 
 - **Top-right** — `Live Status →` (`#live-status-link`), external link to
   `https://friends.washodo.tv`, `target="_blank"`.
-- **Bottom-left** — `← Home` (`#home-floating-link`), links back to
-  `../index.html`. **Every page except the homepage.**
+- **Bottom-left** — a breadcrumb (`#breadcrumb-floating-link`): `← Home`
+  links to `../index.html`, then one indented `›` level per step deeper (e.g.
+  blog index shows `Home › Blog`, chapter pages show
+  `Home › Study Guide › Chapter 6 Vocab`). The current page is the last,
+  grayed-out, non-link step; on blog posts its title is filled in by
+  `js/blog-post.js`. **Every page except the homepage.**
 - **Top-left** — reserved for navigation: the floating ToC on the homepage
   (`#floating-table-of-contents`) and the auto-generated post ToC on
   `blog/post.html` (`#floating-post-toc`).
