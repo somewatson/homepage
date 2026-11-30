@@ -69,6 +69,7 @@ const AUTHORS = {
     name: 'Some Watson',
     url: '../index.html',
     image: '../images/watson_pfp.png',
+    email: 'somewatson@proton.me',
     bio: "I'm a little vtuber who likes to play games and code. This site is artisanally, hand-coded HTML with vanilla JS — like it's still 1997.",
     links: [
       { label: 'Twitch', url: 'https://twitch.tv/somewatson', image: '../images/brand-twitch.svg' },
@@ -134,6 +135,28 @@ function renderAuthor(authorName) {
 
   const authorBio = document.getElementById('author-bio');
   if (authorBio) authorBio.textContent = author.bio;
+
+  // A dedicated contact line, shown only when the author has an email.
+  const authorEmail = document.getElementById('author-email');
+  if (authorEmail) {
+    if (author.email) {
+      authorEmail.classList.remove('hidden');
+      authorEmail.innerHTML = '';
+      const a = document.createElement('a');
+      a.className =
+        'text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2';
+      a.href = 'mailto:' + author.email;
+      const img = document.createElement('img');
+      img.className = 'inline-block h-4 w-4 align-middle';
+      img.src = '../images/brand-email.svg';
+      img.alt = 'email';
+      a.appendChild(img);
+      a.appendChild(document.createTextNode(' ' + author.email));
+      authorEmail.appendChild(a);
+    } else {
+      authorEmail.classList.add('hidden');
+    }
+  }
 
   const authorLinks = document.getElementById('author-links');
   if (authorLinks) {
