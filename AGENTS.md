@@ -177,6 +177,14 @@ rendered markdown. Entries read `n/m` (current/total), the final entry is
 labeled `m/m tl;dr`, and a scroll-spy left arrow (`←`, reusing the homepage's
 `.toc`/`.toc-active` CSS) points at the section you're reading while you scroll.
 
+**Authors:** posts can have guest authors. The byline (top) and the
+end-of-post author card are driven by the front matter `author` field, looked
+up in the `AUTHORS` map in `js/blog-post.js` (currently `Some Watson` and
+`Puddo`; unknown names fall back to Some Watson). To add an author, add a key
+there with `name`, `url`, `image`, `bio`, and `links`. The blog index byline
+is hand-written per entry — copy the per-post byline pattern and swap the
+avatar/name/link for the author.
+
 **To add a post:**
 
 1. Create `blog/YYYY-MM-DD/<slug>.md` with YAML front matter (`title`, `date`,

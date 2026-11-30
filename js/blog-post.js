@@ -62,6 +62,101 @@ function setMeta(name, content) {
   if (el) el.setAttribute('content', content);
 }
 
+// Authors who appear in front matter (`author: "..."`). Each entry drives the
+// byline and the end-of-post author card. Add a new key when someone new posts.
+const AUTHORS = {
+  'Some Watson': {
+    name: 'Some Watson',
+    url: '../index.html',
+    image: '../images/watson_pfp.png',
+    bio: "I'm a little vtuber who likes to play games and code. This site is artisanally, hand-coded HTML with vanilla JS — like it's still 1997.",
+    links: [
+      { label: 'Twitch', url: 'https://twitch.tv/somewatson', image: '../images/brand-twitch.svg' },
+      {
+        label: 'GitHub',
+        url: 'https://github.com/somewatson',
+        image: '../images/brand-github.svg',
+      },
+      {
+        label: 'YouTube',
+        url: 'https://www.youtube.com/@PuddoTV',
+        image: '../images/brand-youtube.svg',
+      },
+      {
+        label: 'Discord',
+        url: 'https://discord.gg/fqZWXV9X',
+        image: '../images/brand-discord.svg',
+      },
+    ],
+  },
+  Puddo: {
+    name: 'Puddo',
+    url: 'https://puddotv.com',
+    image: '../images/puddo_pfp.png',
+    bio: "Puddo is the artist who drew all the art on this site. She's also a little vtuber and she's amazing.",
+    links: [
+      { label: 'Site', url: 'https://puddotv.com', image: '' },
+      { label: 'Twitch', url: 'https://twitch.tv/puddotv', image: '../images/brand-twitch.svg' },
+      { label: 'GitHub', url: 'https://github.com/puddotv', image: '../images/brand-github.svg' },
+      {
+        label: 'YouTube',
+        url: 'https://www.youtube.com/@PuddoTV',
+        image: '../images/brand-youtube.svg',
+      },
+    ],
+  },
+};
+
+// Fill the byline and the end-of-post author card from AUTHORS (defaulting to
+// the site owner). Wild guesses through the front matter's `author` field.
+function renderAuthor(authorName) {
+  const author = AUTHORS[authorName] || AUTHORS['Some Watson'];
+  const bylineLink = document.getElementById('byline-link');
+  if (bylineLink) bylineLink.href = author.url;
+
+  const bylineAvatar = document.getElementById('byline-avatar');
+  if (bylineAvatar) bylineAvatar.src = author.image;
+
+  const bylineName = document.getElementById('byline-name');
+  if (bylineName) {
+    bylineName.textContent = author.name;
+    bylineLink.title = author.name;
+  }
+
+  const authorAvatar = document.getElementById('author-avatar');
+  if (authorAvatar) authorAvatar.src = author.image;
+
+  const authorNameEl = document.getElementById('author-name');
+  if (authorNameEl) {
+    authorNameEl.href = author.url;
+    authorNameEl.textContent = author.name;
+  }
+
+  const authorBio = document.getElementById('author-bio');
+  if (authorBio) authorBio.textContent = author.bio;
+
+  const authorLinks = document.getElementById('author-links');
+  if (authorLinks) {
+    authorLinks.innerHTML = '';
+    author.links.forEach((link) => {
+      const a = document.createElement('a');
+      a.className =
+        'text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2';
+      a.href = link.url;
+      a.target = '_blank';
+      if (link.image) {
+        const img = document.createElement('img');
+        img.className = 'inline-block';
+        img.src = link.image;
+        img.alt = '';
+        a.appendChild(img);
+      }
+      a.appendChild(document.createTextNode(' ' + link.label));
+      authorLinks.appendChild(a);
+    });
+  }
+}
+
 function loadPost() {
   const body = document.getElementById('post-body');
   if (!body) return;
@@ -110,9 +205,10 @@ function loadPost() {
       }
 
       const dateEl = document.getElementById('post-date');
-      const authorEl = document.getElementById('post-author');
       if (date) dateEl.textContent = date;
-      if (author) authorEl.textContent = (date ? ' · ' : '') + 'by ' + author;
+
+      // Byline + author card come from the post's `author` front matter.
+      renderAuthor(author);
 
       const tagsEl = document.getElementById('post-tags');
       if (tags.length > 0) {
@@ -134,6 +230,13 @@ function loadPost() {
       });
       body.innerHTML = md.render(content);
       buildPostToc(body);
+
+      // Reading time: a rough word-count estimate, shown in the byline.
+      const rtEl = document.getElementById('post-reading-time');
+      if (rtEl) {
+        rtEl.textContent =
+          Math.max(1, Math.round(body.textContent.trim().split(/\s+/).length / 200)) + ' min read';
+      }
 
       // Open external links in a new tab, like the rest of the site.
       body.querySelectorAll('a').forEach((a) => {

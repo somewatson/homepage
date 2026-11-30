@@ -41,7 +41,11 @@
             <div class="space-y-4">
               <!-- Blog Post Entry: copy this block for a new post. Link to
                    post.html?p=YYYY-MM-DD/<slug> which matches the markdown
-                   file at blog/YYYY-MM-DD/<slug>.md. Newest first. -->
+                   file at blog/YYYY-MM-DD/<slug>.md. Newest first.
+                   The byline is per post: swap the avatar/name/link for the
+                   author (see index.html header + js/blog-post.js AUTHORS).
+                   Guest posts by Puddo use images/puddo_pfp.png and link to
+                   https://puddotv.com (target="_blank"). -->
               <div class="flex flex-col space-y-1">
                 <a
                   href="post.html?p=2026-11-28/deepseek-v4-flash-on-4x-amd-mi300a-with-vllm"
@@ -50,7 +54,23 @@
                   Running DeepSeek-V4-Flash on 4&times; AMD MI300A with vLLM: the flags that
                   actually mattered &rarr;
                 </a>
-                <span class="text-xs text-gray-500">November 28, 2026</span>
+                <span class="flex flex-wrap items-center gap-1.5 text-xs text-gray-500">
+                  <img
+                    src="../images/watson_pfp.png"
+                    alt="Some Watson"
+                    class="h-4 w-4 rounded-full"
+                    width="16"
+                    height="16"
+                  />
+                  <a
+                    href="../index.html"
+                    rel="author"
+                    class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2"
+                    >Some Watson</a
+                  >
+                  <span aria-hidden="true">·</span>
+                  November 28, 2026
+                </span>
                 <p class="text-gray-700 font-normal">
                   Self-hosting the DeepSeek-V4-Flash model on four AMD MI300A APUs with vLLM: the
                   host settings and flags that actually matter, the one setting that cost 47 seconds
