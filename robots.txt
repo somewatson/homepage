@@ -1,0 +1,19 @@
+# robots.txt for somewatson.com
+# Public by design: this is a hand-coded personal site and we want the
+# indie web to find it. We only keep internal/scratch files out of indexes.
+
+User-agent: *
+Allow: /
+# Internal or leftover files that shouldn't be indexed:
+Disallow: /scratch/
+Disallow: /node_modules/
+Disallow: /basic-homepage.html
+
+# Marginalia Search — a text-first small-web crawler. They ask to be
+# explicitly allowed; the site is a great fit for their index.
+User-agent: search.marginalia.nu
+Allow: /
+
+# WibyBot (the classic-web search engine) — same story, allow it.
+User-agent: wiby
+Allow: /
