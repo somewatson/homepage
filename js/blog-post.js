@@ -88,6 +88,11 @@ const AUTHORS = {
         url: 'https://discord.gg/fqZWXV9X',
         image: '../images/brand-discord.svg',
       },
+      {
+        label: 'Hacker News',
+        url: 'https://news.ycombinator.com/user?id=somewatson',
+        image: '../images/brand-hn.svg',
+      },
     ],
   },
   Puddo: {
