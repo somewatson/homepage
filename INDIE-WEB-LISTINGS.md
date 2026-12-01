@@ -14,15 +14,15 @@ submission happens. Goal: hand-coded, 1997-flavored personal site + tech blog
 | Site | Status | How to submit | Notes |
 |---|---|---|---|
 | [Wiby](https://wiby.org/submit/) | ✅ Submitted 2026-11-30 | Public form + CAPTCHA | Search engine for the classic web; prefers simple HTML, minimal cosmetic JS. Suggest the homepage + a few article pages, not the whole site. |
-| [Marginalia Search](https://github.com/MarginaliaSearch/submit-site-to-marginalia-search) | ⬜ | Email `contact@marginalia-search.com` OR GitHub PR to `sites.txt` | Text-first small-web crawler. Add `robots.txt` allowing `search.marginalia.nu` first. Crawl every 8–10 weeks; be patient. |
+| [Marginalia Search](https://github.com/MarginaliaSearch/submit-site-to-marginalia-search) | ✅ PR #937 submitted 2026-12-01 | Email `contact@marginalia-search.com` OR GitHub PR to `sites.txt` | Text-first small-web crawler. robots.txt allows `search.marginalia.nu`. Crawl every 8–10 weeks; be patient. |
 
 ## Indie / curated blog directories
 
 | Site | Status | How to submit | Notes |
 |---|---|---|---|
-| [smallweb.cc](https://smallweb.cc/submit) | ⬜ | Email `submit@smallweb.cc` (put "smallweb" / "website submission" in subject) | Literally asks for "1997 webmaster-style email" — perfect fit. No ads; personal sites only. |
-| [ooh.directory](https://ooh.directory/suggest/) | ⬜ | Suggest form | Hand-picked English blogs; requires RSS/Atom feed (✅ we have one). Reviews take a while. |
-| [indieblog.page](https://indieblog.page/suggest) | ⬜ | Suggest form (feed URL or homepage) | Needs valid RSS/Atom; JSON Feed not supported. Check W3C feed validator first. |
+| [smallweb.cc](https://smallweb.cc/submit) | ✅ Submitted 2026-12-01 | Email `submit@smallweb.cc` (put "smallweb" / "website submission" in subject) | Literally asks for "1997 webmaster-style email" — perfect fit. No ads; personal sites only. |
+| [ooh.directory](https://ooh.directory/suggest/) | ✅ Submitted 2026-12-01 (pending review) | Suggest form | Hand-picked English blogs; requires RSS/Atom feed (✅ we have one). Reviews take a while. |
+| [indieblog.page](https://indieblog.page/suggest) | ✅ Submitted 2026-12-01 (in suggestion pool, pending review) | Suggest form (feed URL or homepage) | Needs valid RSS/Atom; JSON Feed not supported. Submitted the feed URL directly. |
 | [BlogR Directory](https://blogr.directory/submit/) | ⬜ | Form, GitHub issue, or email `add@blogr.directory` | Explicitly welcomes AI-built sites as long as content is human-written — our attribution helps. |
 | [BlogScroll](https://github.com/blogscroll/blogscroll) | ⬜ | GitHub PR (TOML entry) | Rejects AI-generated content — ask before submitting given the post credits AI help. Wants a favicon on the same domain + last-updated. |
 | [Makers Who Blog](https://makerswhoblog.com/submissions) | ⬜ | Form | "Makers writing on their own websites"; hand-coded site qualifies. |
