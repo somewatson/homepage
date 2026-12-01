@@ -55,7 +55,7 @@
   </head>
   <body id="body">
     <div class="flex flex-col items-center justify-center space-y-10">
-      <div class="text-center p-2 bg-gray-100 m-10 min-w-150">
+      <div class="text-center p-2 bg-gray-100 m-6 sm:m-10 w-full max-w-150">
         <div class="rounded-xl bg-white p-10">
           <h1 class="text-xl">Chapter 6 Vocab</h1>
           <a
@@ -67,9 +67,12 @@
         </div>
       </div>
     </div>
-    <div id="app">
-      <div class="flex space-y-25" v-for="n in Math.ceil(vocabWords.length / 3)">
-        <div class="flip-card flex-1" v-for="m in 3">
+    <div id="app" v-cloak>
+      <div
+        class="flex flex-wrap justify-center gap-x-6 gap-y-8"
+        v-for="n in Math.ceil(vocabWords.length / 3)"
+      >
+        <div class="flip-card flex-1 max-w-300" v-for="m in 3">
           {{ void(vocabWord = vocabWords[((n - 1) * 3) + (m - 1)]) }}
           <div v-if="vocabWord">
             <!-- Front of the card -->
@@ -85,7 +88,7 @@
             <!-- Back of the card -->
             <div class="flip-card-back">
               <div class="bg-gray-100 p-2">
-                <div class="rounded-xl bg-white p-15 text-lg/7 text-gray-700">
+                <div class="rounded-xl bg-white p-5 text-lg/7 text-gray-700">
                   <div class="space-y-5 text-lg text-gray-950 font-medium">
                     <p
                       class="text-center font-bold underline decoration-violet-600 underline-offset-3"
@@ -109,6 +112,10 @@
           </div>
         </div>
       </div>
+    </div>
+    <div class="flashcard-loader" role="status" aria-live="polite">
+      <p class="text-sm font-bold">Loading flashcards&hellip;</p>
+      <div class="track"><div class="bar"></div></div>
     </div>
     <div
       class="fixed top-2 right-2 z-10 max-sm:bg-gray-100 max-sm:rounded max-sm:px-1.5 max-sm:py-0.5 sm:top-4 sm:right-4 opacity-100 pointer-events-auto"

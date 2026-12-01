@@ -244,7 +244,10 @@ loaded by every page, and per-page scripts no longer duplicate it.
 
 - `learning-japanese/`: flashcards per chapter (`ch6.html`, `ch7.html`,
   `ch8.html`), each with a matching `js/learning-japanese-chN.js`. Cards flip
-  on hover. `learning-japanese/README.md` tracks vocab-checkbox progress.
+  on hover. Pages use Vue from a CDN and the `#app` root carries `v-cloak` so
+  the raw template never flashes before mount; a `.flashcard-loader` progress
+  bar shows while loading (CSS in `learning-japanese.css`).
+  `learning-japanese/README.md` tracks vocab-checkbox progress.
 - `washodo/`: Washodo community links page; same meta-tag + Tailwind pattern.
 
 ## Image & asset conventions
