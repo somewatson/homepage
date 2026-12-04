@@ -26,7 +26,7 @@
             <h1 class="text-xl font-bold text-center mb-5">Watson's Blog</h1>
 
             <p class="text-center text-xs text-gray-500 -mt-3 mb-4">
-              Last posted: November 28, 2026
+              Last posted: December 4, 2026
             </p>
 
             <p>
@@ -50,6 +50,37 @@
                    author (see index.html header + js/blog-post.js AUTHORS).
                    Guest posts by Puddo use images/puddo_pfp.png and link to
                    https://puddotv.com (target="_blank"). -->
+              <div class="flex flex-col space-y-1">
+                <a
+                  href="post.html?p=2026-12-04/llama-cpp-vision-neoverse-n1"
+                  class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2 font-bold"
+                >
+                  Self-hosting a vision model on ARM Neoverse-N1 CPUs with llama.cpp: what actually
+                  mattered &rarr;
+                </a>
+                <span class="flex flex-wrap items-center gap-1.5 text-xs text-gray-500">
+                  <img
+                    src="../images/watson_pfp.png"
+                    alt="Some Watson"
+                    class="h-4 w-4 rounded-full"
+                    width="16"
+                    height="16"
+                  />
+                  <a
+                    href="../index.html"
+                    rel="author"
+                    class="text-gray-950 underline decoration-lime-600 underline-offset-3 hover:decoration-2"
+                    >Some Watson</a
+                  >
+                  <span aria-hidden="true">·</span>
+                  December 4, 2026
+                </span>
+                <p class="text-gray-700 font-normal">
+                  Running the Qwen3.6-35B-A3B vision model on Neoverse-N1 CPUs with llama.cpp: the
+                  NUMA pinning that mattered most, the thread count that broke MTP, and moving the
+                  vision encoder to a small GPU.
+                </p>
+              </div>
               <div class="flex flex-col space-y-1">
                 <a
                   href="post.html?p=2026-11-28/deepseek-v4-flash-on-4x-amd-mi300a-with-vllm"

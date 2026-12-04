@@ -5,9 +5,23 @@
     <link>https://somewatson.com/blog/</link>
     <description>Some Watson's blog: coding, self-hosting, and life.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:58:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:17:02 GMT</lastBuildDate>
     <atom:link href="https://somewatson.com/blog/rss.xml" rel="self" type="application/rss+xml" />
         <item>
+      <title>Self-hosting a vision model on ARM Neoverse-N1 CPUs with llama.cpp: what actually mattered</title>
+      <link>https://somewatson.com/blog/post.html?p=2026-12-04%2Fllama-cpp-vision-neoverse-n1</link>
+      <guid isPermaLink="true">https://somewatson.com/blog/post.html?p=2026-12-04%2Fllama-cpp-vision-neoverse-n1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>I have two ARM machines built on Neoverse-N1 cores. One is a dual-socket Ampere Altra server with 80 cores per socket. The other is a single-socket 64-core workstation that I also use as a desktop. Neither has a big GPU. The server has a small RTX A2000 that it shares with ComfyUI, and the workstati…</description>
+      <category>llama.cpp</category>
+      <category>arm</category>
+      <category>neoverse-n1</category>
+      <category>ampere-altra</category>
+      <category>qwen</category>
+      <category>vision</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
       <title>Running DeepSeek-V4-Flash on 4× AMD MI300A with vLLM: the flags that actually mattered</title>
       <link>https://somewatson.com/blog/post.html?p=2026-11-28%2Fdeepseek-v4-flash-on-4x-amd-mi300a-with-vllm</link>
       <guid isPermaLink="true">https://somewatson.com/blog/post.html?p=2026-11-28%2Fdeepseek-v4-flash-on-4x-amd-mi300a-with-vllm</guid>
